@@ -1,0 +1,11 @@
+{
+  "input_width": 224,
+  "input_height": 224,
+  "preprocess": "scale_0_255",
+  "labels": [
+    "unripe",
+    "ripe",
+    "overripe",
+    "rotten"
+  ]
+}

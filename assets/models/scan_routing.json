@@ -1,0 +1,29 @@
+{
+  "disease": {
+    "tflite": "disease_mobilenetv2.tflite",
+    "meta": "disease_mobilenetv2_meta.json",
+    "modes": {
+      "leaf": {
+        "class_indices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "fruit": {
+        "class_indices": [
+          0,
+          4
+        ]
+      }
+    }
+  },
+  "ripeness": {
+    "tflite": "ripeness_efficientnet.tflite",
+    "meta": "ripeness_efficientnet_meta.json",
+    "modes": {
+      "ripeness": {}
+    }
+  }
+}

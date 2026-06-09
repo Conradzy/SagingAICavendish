@@ -1,0 +1,17 @@
+{
+  "terminal.integrated.env.windows": {
+    "Path": "C:\\Users\\raymo\\AppData\\Local\\flutter\\bin;${env:Path}",
+    "PATH": "C:\\Users\\raymo\\AppData\\Local\\flutter\\bin;${env:PATH}"
+  },
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "$flutterBin = Join-Path $env:LOCALAPPDATA 'flutter\\bin'; if ($env:Path -notlike \"*$flutterBin*\") { $env:Path = \"$flutterBin;$env:Path\" }"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

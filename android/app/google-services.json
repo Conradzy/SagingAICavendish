@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "657565005578",
+    "project_id": "bananacavendish-43fbd",
+    "storage_bucket": "bananacavendish-43fbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657565005578:android:344f9f8bba9309f8352cf3",
+        "android_client_info": {
+          "package_name": "com.banana.project_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "657565005578-8lei51sif8r1a799t9q06ucm465n5l5i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.banana.project_1",
+            "certificate_hash": "c5a5282afad3692c6b92ef83d46177924d233d21"
+          }
+        },
+        {
+          "client_id": "657565005578-qtlkmumnhb7nph6i8resrrdd6kna6vl5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8SEj9cIe1pGI-WriJXx-Xl9uW9piZaes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "657565005578-qtlkmumnhb7nph6i8resrrdd6kna6vl5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
