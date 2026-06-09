@@ -1,17 +1,36 @@
-# bananacavendish
+# SagingAICavendish
 
-A new Flutter project.
+SagingAI — a mobile application for Cavendish banana **disease detection**, **fruit defect detection**, and **ripeness classification**.
 
-## Getting Started
+Built with Flutter, on-device TFLite models, and Firebase (Auth, Firestore, Storage).
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Leaf & fruit disease / defect scanning (MobileNetV2)
+- Ripeness classification (EfficientNetB0)
+- In-app camera with square crop guide
+- Google & email sign-in
+- Per-account scan history
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Getting started
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
+
+Release APK:
+
+```bash
+flutter build apk --release
+```
+
+Output: `build/app/outputs/flutter-apk/app-release.apk`
+
+## Firebase
+
+Configure `android/app/google-services.json` and deploy rules:
+
+```bash
+firebase deploy --only firestore:rules,storage
+```
